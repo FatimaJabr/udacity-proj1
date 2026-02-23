@@ -16,11 +16,6 @@
         <div class="logo">
           <img src="./imgs/logo.png" alt="logo" />
         </div>
-        <div class="menu-toggle">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
         <div class="nav-links">
           <a href="./index.html">Home</a>
           <a href="#">About</a>
@@ -28,7 +23,7 @@
           <a href="./Page/contact.html">Contact</a>
         </div>
       </nav>
-      <section class="hero">
+      <section class="hero" aria-label="Hero banner">
         <article class="content">
           <h1>The AI for problem solvers</h1>
           <form class="signup-form">
@@ -37,7 +32,8 @@
               Continue with Google
             </button>
             <p class="divider">OR</p>
-            <input type="email" placeholder="Enter your email" required>
+            <label for="email">Email address</label>
+            <input id="email" type="email" placeholder="Enter your email" required>
             <button type="submit" class="email-btn">
               Continue with email
             </button>
@@ -52,13 +48,17 @@
   <main>
     <div class="container">
       <section class="about">
-        <div class="about-image">
-          <img src="./imgs/about.png" alt="Claude interface">
-        </div>
+        <figure class="about-image">
+          <img src="./imgs/about.png" alt="Claude AI interface showing workspace tools">
+          <figcaption>
+            Claude AI interface used for creating and collaborating on projects.
+          </figcaption>
+        </figure>
         <div class="about-content">
           <h2>Meet Claude</h2>
           <p class="about-desc">
-            Claude is a next generation AI assistant built by Anthropic and trained
+            <strong>Claude</strong> is a <em>next-generation AI assistant</em>
+            built by <span class="brand">Anthropic</span> and trained
             to be safe, accurate, and secure to help you do your best work.
           </p>
           <div class="feature active">
@@ -77,13 +77,13 @@
         </div>
       </section>
 
-      <section class="plans">
-        <h2>Explore plans</h2>
+      <section class="plans" aria-labelledby="plans-title">
+        <h2 id="plans-title">Explore plans</h2>
         <div class="pricing">
           <div class="card">
             <h3>Free</h3>
             <p class="subtitle">Try Claude</p>
-            <h3 class="price">$0</h3>
+            <p class="price">$0</p>
             <p class="small">Free for everyone</p>
             <button>Try Claude</button>
             <hr>
@@ -98,7 +98,7 @@
           <div class="card">
             <h3>Pro</h3>
             <p class="subtitle">For everyday productivity</p>
-            <h3 class="price">$17</h3>
+            <p class="price">$17</p>
             <p class="small">Per month with annual subscription discount</p>
             <button>Try Claude</button>
             <hr>
@@ -117,7 +117,7 @@
           <div class="card">
             <h3>Max</h3>
             <p class="subtitle">5–20x more usage than Pro</p>
-            <h3 class="price">From $100</h3>
+            <p class="price">From $100</p>
             <p class="small">Per month billed monthly</p>
             <button>Try Claude</button>
             <hr>

@@ -241,6 +241,12 @@ input {
   align-items: center;
 }
 
+.brand{
+  text-decoration: underline;
+  font-weight: 600;
+  color: rgb(89, 59, 14);
+}
+
 .about-image img {
   width: 100%;
   border-radius: 20px;
@@ -290,4 +296,12 @@ input {
   .about-desc {
     margin: auto auto 30px;
   }
+}
+/* hide about image on small screens */
+@media (max-width: 768px){
+
+  .about-image{
+    display: none;
+  }
+
 }
