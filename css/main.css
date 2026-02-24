@@ -15,13 +15,6 @@
   align-items: center;
 }
 
-.content h1 {
-  font-size: 50px;
-  line-height: 1.1;
-  margin-bottom: 40px;
-  color: #111;
-  text-align: center;
-}
 
 .signup-form {
   background: #fff;
@@ -130,12 +123,6 @@ input {
   padding: 80px 60px;
 }
 
-.plans h2 {
-  text-align: center;
-  font-size: 32px;
-  margin-bottom: 50px;
-}
-
 .pricing {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -159,18 +146,12 @@ input {
   transform: translateY(-6px);
 }
 
-.card h3 {
-  margin: 0;
-  font-size: 24px;
-}
-
 .subtitle {
   color: #666;
   margin: 8px 0 25px;
 }
 
 .price {
-  font-size: 38px;
   font-weight: bold;
   margin: 10px 0;
 }
@@ -253,12 +234,6 @@ input {
   display: block;
 }
 
-.about-content h2 {
-  font-size: 44px;
-  margin-bottom: 20px;
-  color: #111;
-}
-
 .about-desc {
   color: #666;
   line-height: 1.6;
@@ -272,19 +247,8 @@ input {
   color: #777;
 }
 
-.feature h3 {
-  font-size: 22px;
-  font-weight: 500;
-}
-
 .feature.active {
   color: #111;
-}
-
-.feature.active p {
-  margin-top: 10px;
-  color: #666;
-  line-height: 1.6;
 }
 
 @media (max-width: 992px) {
